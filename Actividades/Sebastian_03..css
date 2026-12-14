@@ -1,0 +1,17 @@
+h1 {
+    background-color: rgb(109, 141, 205);
+    border-radius: 5px;
+    text-align: center;
+}
+p {
+    background-color: rgb(196, 202, 217);
+    border-radius: 5px;
+    text-align: center;
+}
+body {
+    background-color: rgb(55, 70, 120);
+}
+img {
+    border-radius: 20px;
+    
+}

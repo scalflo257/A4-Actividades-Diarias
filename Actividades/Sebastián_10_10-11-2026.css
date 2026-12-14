@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background: -moz-linear-gradient(to right, rgb(120, 150, 204) 49%, rgb(135, 135, 190) 50%);
+}
+
+header{
+    color: white;
+    background: -moz-linear-gradient(to right, rgb(55, 94, 133) 49%, rgb(71, 71, 103) 50%);
+    text-align: center;
+    padding: 20px;
+}
+
+video,audio{
+    padding-top: 20px;
+    width: 50%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    text-align: center;
+}
+
+footer{
+    color: white;
+    background: -moz-linear-gradient(to right, rgb(55, 94, 133) 49%, rgb(71, 71, 103) 50%);
+    text-align: center;
+    padding: 20px;
+    clear: both;
+}
+
+iframe {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+

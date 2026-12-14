@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;   
+}
+
+#FotoMundial{
+    position: fixed;
+    min-height: 100%;
+    min-width: 100%;
+}
+
+header{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: yellow;
+    opacity: 0.8;
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    padding: 20px;
+    background-color: brown;
+}
+
+footer{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: yellow;
+    opacity: 0.8;
+    background-color: brown;
+    position: fixed;
+    padding: 20px;
+    width: 100%;
+    bottom: 0px;
+}
+
+body{
+    background-color: goldenrod;
+}
+
+#VideoMP4{
+    position: fixed;
+    min-height: 100%;
+    min-width: 100%;
+}

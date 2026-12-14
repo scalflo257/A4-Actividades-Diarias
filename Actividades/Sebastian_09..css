@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h2{
+    text-align: center;
+    padding: 20px;
+}
+
+header{
+    background-color: darkslateblue;
+    text-align: center;
+    padding: 20px;
+    border: 5px solid black
+}
+
+section{
+    width: 33%;
+    float: left;
+    padding: 20px;
+}
+
+footer{
+    background-color: darkslateblue;
+    height: 80px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    border: 5px solid black;
+    text-align: center;
+}
+
+header, footer{
+    color: white;
+}
+
+body{
+    background-color: bisque;
+}

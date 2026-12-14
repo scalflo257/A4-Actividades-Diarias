@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: bisque
+}
+h1{
+    margin: 20px;
+    color: azure;
+    text-shadow: black 1px 1px 2px;
+    text-align: center;
+}
+.menuFlex{
+    display: flex;
+    justify-content: space-around;
+    /** flex-direction: row-reverse **/
+    width: 80%;
+    margin: 20px auto 20px auto;
+    overflow: hidden;
+    border-top: 2px black solid;
+
+}
+.menuFlex a:first-child{
+    border-bottom-left-radius: 20px;
+}
+.menuFlex a:last-child{
+    border-bottom-right-radius: 20px;
+}
+.menuFlex a:nth-child(1){
+    background-color: aquamarine;
+}
+.menuFlex a{
+    text-decoration: none;
+    background-color: beige;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    flex-grow: 1;
+}
+.menuFlex a:hover{
+    background-color: rgb(199, 199, 156);
+    border-bottom: 1px solid black;
+}

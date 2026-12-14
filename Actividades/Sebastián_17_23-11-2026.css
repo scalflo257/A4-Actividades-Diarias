@@ -1,0 +1,49 @@
+*{
+    margin: 10px;
+    box-sizing: border-box;
+    border-radius: 25px;
+}
+
+*::selection{
+    background-color:slategrey
+
+}
+
+article{
+    font-size: 1.5em;
+    text-align: justify;
+    column-count: 3;
+    column-rule: 3px solid brown;
+    margin-top: 50px;
+}
+
+p::first-letter{
+    font-size: 3em;
+    color:rgb(228, 166, 10);
+}
+
+p::first-line{
+    color: rgb(72, 1, 1);
+}
+
+main{
+    padding: 10px;
+    background-image: linear-gradient(to bottom, rgb(102, 180, 222), rgb(255, 255, 255));
+}
+
+h1,h2{
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#Autor{
+    color: white;
+    text-transform: lowercase;
+}
+
+#Autor::before,#Autor::after{
+    content:"º º";
+    margin: 4px;
+    border: 1px solid white;
+    border-radius: 10px;
+}

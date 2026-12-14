@@ -1,0 +1,21 @@
+*{
+    color: white;
+    
+}
+
+header{
+    background-color: teal;   
+    border-radius: 5px;
+}
+
+section{
+    background-color: teal;
+    border-radius: 5px;
+    margin-left: 50px;
+    margin-right: 50px; 
+}
+
+a{
+    text-align: center;
+    color: black;
+}

@@ -1,0 +1,49 @@
+/*
+    Actividad 6
+    SEBASTIÁN CALDERÓN FLORES
+*/
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+
+}
+
+.menuH a{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    float: left;
+    width: 25%;
+    text-align: center;
+    padding: 20px;
+}
+
+.menuH a:hover{
+    background-color: white;
+    color: black;
+}
+
+.menuH{
+    overflow: hidden;
+    border: 5px double;
+}
+.menuV{
+    float: left;
+    border: 5px double;
+    width: 26%;
+    overflow: hidden;
+}
+.menuV a{
+    background-color: black;
+    color: white;
+    text-decoration: none; 
+    padding: 20px;
+    display: block;
+   
+}
+
+.menuV a:hover{
+    background-color: white;
+    color: black;
+}
